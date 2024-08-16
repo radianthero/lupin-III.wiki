@@ -24,7 +24,7 @@ Located at the bottom of the json, you'll see the choices from the game. They ha
 
 It'll look very similar to the rest of the changes.
 
-   `{
+    `{
       "PositionDec": 583446, <br />
       "PositionHex": "0x0008E716", <br />
       "ByteLengthDec": 41, <br />
