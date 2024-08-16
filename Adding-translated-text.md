@@ -38,7 +38,7 @@ The spacing is typically more strict than the rest of the json file, you can wri
 
 If you need to edit the game with a direct .asm file, you'll have more work to do, for the most part, you won't have to do this, but if you do, here's how. 
 
-`TextMain($43AC5A50, 10, 0, " There should be enough treasure")`
+    `TextMain($43AC5A50, 10, 0, " There should be enough treasure")`
 
 Here's another example of how it's done. The spot to add these would be in the `JsonFixes.asm` file. 
 
