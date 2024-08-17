@@ -49,4 +49,5 @@ Muttvil For looking through Disc 2 and giving it a more detailed translation.
 ## Art replacement by
 
 Aldi_09 for re-creating the title card to be in English, along with the banners used in game/save.
-[NewGBAXL](https://github.com/NewGBAXL) for making the rest of the graphic changes to the menus/sub menus
+
+[NewGBAXL](https://github.com/NewGBAXL) for making the rest of the graphic changes to the menus/sub-menus
