@@ -26,6 +26,8 @@ B003003A 2C1200FF <br />
 C2008968 00000001 <br />
 60000000 00000000
 
+3 Save the code, and you're done!
+
 ## Nintendont Instructions
 
 It's easier to just watch [this video](https://www.youtube.com/watch?v=J4jg2rZWH-k). If you have wifi/internet on the Wii you can download it off the Wii Homebrew shop, otherwise, when the video prompts you to add in text, you'll use the text file from the file given, or make one with the code above. 
@@ -34,4 +36,4 @@ It's easier to just watch [this video](https://www.youtube.com/watch?v=J4jg2rZWH
 
 Do note, that this is untested, as our testing has been done on Wii and Dolphin
 
-If you're playing on GameCube, you'll have to add the code manually with Swiss, it should work as is, but if you need it to be converted, take the Gecko code and put it through [this converter here](https://gamehacking.org/system/ngc) to see if the AR code itself works.
+If you're playing on GameCube, you'll have to add the code with Swiss, it should work as is, but if you need it to be converted, take the Gecko code and put it through [this converter here](https://gamehacking.org/system/ngc) to see if the AR code itself works.
