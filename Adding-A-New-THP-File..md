@@ -6,7 +6,7 @@ The following tutorial was made by the user [mashedmonk](https://github.com/mash
 
 ## Get the original videos
 
-To get the original thp files, on a J copy of Disc 2, open in gcrebuilder, go to the movie folder, then export last_00.thp and last_01.thp. Another way is through Dolphin.
+To get the original thp files, on a J copy of Disc 2, open in gcrebuilder, go to the movie folder, then export last_00.thp and last_01.thp. Another way is through Dolphin, and exporting the file through the properties, but you need gcrebuilder to put it back in or use `compile.bat`
 
 ## Convert the videos
 
