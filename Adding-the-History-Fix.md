@@ -32,6 +32,6 @@ It's easier to just watch [this video](https://www.youtube.com/watch?v=J4jg2rZWH
 
 ## Swiss Instructions
 
-Do note, that this is untested, as our testing has been done on console and Dolphin
+Do note, that this is untested, as our testing has been done on Wii and Dolphin
 
 If you're playing on GameCube, you'll have to add the code manually with Swiss, it should work as is, but if you need it to be converted, take the Gecko code and put it through [this converter here](https://gamehacking.org/system/ngc) to see if the AR code itself works.
