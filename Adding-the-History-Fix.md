@@ -28,7 +28,7 @@ C2008968 00000001 <br />
 
 ## Nintendont Instructions
 
-It's easier to just watch [this video]https://www.youtube.com/watch?v=J4jg2rZWH-k. If you have wifi/internet on the Wii you can download it off the Wii Homebrew shop, otherwise, when the video prompts you to add in text, you'll use the text file from the file given, or make one with the code above. 
+It's easier to just watch [this video](https://www.youtube.com/watch?v=J4jg2rZWH-k). If you have wifi/internet on the Wii you can download it off the Wii Homebrew shop, otherwise, when the video prompts you to add in text, you'll use the text file from the file given, or make one with the code above. 
 
 ## Swiss Instructions
 
