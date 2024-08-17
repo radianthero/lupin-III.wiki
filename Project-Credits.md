@@ -2,9 +2,9 @@
 
 Original translation and programming were done by Peter Lemon.
 
-Radianthero for working on the project years after it was last worked on.
+[Radianthero](https://github.com/radianthero) for working on the project years after it was last worked on.
 
-Special thanks to Drgn for hosting the repo, helping to debug stuff, and setting up the project files.
+Special thanks to [Drgn](https://github.com/BttrDrgn) for hosting the repo, helping to debug stuff, and setting up the project files.
 
 ## Tools used
 
@@ -16,7 +16,7 @@ jackoalan for making [avthp](https://github.com/jackoalan/avthp) allowing to reb
 
 ffpeg for video encoding <https://www.ffmpeg.org/>
 
-AaronRules5 for assisting with getting thp files working on the system itself.
+[AaronRules5](https://github.com/AaronRules5) for assisting with getting thp files working on the system itself.
 
 Mashedmonk for creating scripts to get the thp to not have audio popping issues, along with making a tutorial on how to make a new thp file for the game.
 
