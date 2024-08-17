@@ -2,7 +2,7 @@
 
 1 In Dolphin, right-click Lupin Disc 1 (doesn't matter for Disc 2) and go to the `Gecko Codes` tab.
 
-2 Press `Add new Code`, add a name, and in the `Code` section, you'll want to copy and paste the Gecko Code. This is included in a txt file with the release. if you lost it somehow, you can copy it from here:
+2 Press `Add New Code`, add a name, and in the `Code` section, you'll want to copy and paste the Gecko Code. This is included in a txt file with the release. if you lost it somehow, you can copy it from here:
 
 C20095B8 00000002 <br />
 7CE0FA14 3A400000 <br />
