@@ -8,23 +8,23 @@ Special thanks to [Drgn](https://github.com/BttrDrgn) for hosting the repo, help
 
 ## Tools used
 
-PTwr for making [BinStrings](https://github.com/PTwr/0079tl), allowing for easy text editing
+[PTwr](https://github.com/PTwr) for making [BinStrings](https://github.com/PTwr/0079tl), allowing for easy text editing
 
-Lord-Giganticus for making [THP-Converter](https://github.com/Lord-Giganticus/THP-Converter) allowing for thp and mp4 to be converted easily.
+[Lord-Giganticus](https://github.com/Lord-Giganticus) for making [THP-Converter](https://github.com/Lord-Giganticus/THP-Converter) allowing for thp and mp4 to be converted easily.
 
-jackoalan for making [avthp](https://github.com/jackoalan/avthp) allowing to rebuild a new thp.
+[jackoalan](https://github.com/jackoalan) for making [avthp](https://github.com/jackoalan/avthp) allowing to rebuild a new thp.
 
 ffpeg for video encoding <https://www.ffmpeg.org/>
 
 [AaronRules5](https://github.com/AaronRules5) for assisting with getting thp files working on the system itself.
 
-Mashedmonk for creating scripts to get the thp to not have audio popping issues, along with making a tutorial on how to make a new thp file for the game.
+[Mashedmonk](https://github.com/mashedmonk) for creating scripts to get the thp to not have audio popping issues, along with making a tutorial on how to make a new thp file for the game.
 
 ## Programming by
 
-Radianthero for adding in the translations for all chapters.
+[Radianthero](https://github.com/radianthero)for adding in the translations for all chapters.
 
-NewGBAXL for working on save file/error messages, the history Gecko code patch, along with general support help.
+[NewGBAXL](https://github.com/NewGBAXL) for working on save file/error messages, the history Gecko code patch, along with general support help.
 
 ## Translations by
 
@@ -34,20 +34,19 @@ Cindi/Robindebank for finishing the rest of chapter 1, along with a partial tran
 
 Jebbi/Jebbi90 for translating chapters 2-6.
 
-Radiant for machine translating the rest of chapter 6, chapter 7, chapter 8, and rough translations for Disc 2's fmv.
+[Radianthero](https://github.com/radianthero) for machine translating the rest of chapter 6, chapter 7, chapter 8, and rough translations for Disc 2's fmv.
 
 ## Proofreading by
 
-NewGBAXL for looking through the whole game as well, fixing text alignments
+[NewGBAXL](https://github.com/NewGBAXL) for looking through the whole game as well, fixing text alignments
 
-Arhkma_Muddykipz for looking through chapters 1-5, and fixing typos.
+[Arhkma_Muddykipz](https://www.youtube.com/@arhkma_muddykipz) for looking through chapters 1-5, and fixing typos.
 
-Mashedmonk for looking through the whole game and fixing typos.
+[Mashedmonk](https://github.com/mashedmonk) for looking through the whole game and fixing typos.
 
 Muttvil For looking through Disc 2 and giving it a more detailed translation.
 
 ## Art replacement by
 
 Aldi_09 for re-creating the title card to be in English, along with the banners used in game/save.
-
-NewGBAXL for making the rest of the graphic changes to the menus/sub menus
+[NewGBAXL](https://github.com/NewGBAXL) for making the rest of the graphic changes to the menus/sub menus
