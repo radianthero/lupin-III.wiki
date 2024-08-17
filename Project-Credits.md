@@ -18,7 +18,7 @@ ffpeg for video encoding <https://www.ffmpeg.org/>
 
 AaronRules5 for assisting with getting thp files working on the system itself.
 
-mashedmonk for creating scripts to get the thp to not have audio popping issues, along with making a tutorial on how to make a new thp file for the game.
+Mashedmonk for creating scripts to get the thp to not have audio popping issues, along with making a tutorial on how to make a new thp file for the game.
 
 ## Programming by
 
@@ -40,14 +40,14 @@ Radiant for machine translating the rest of chapter 6, chapter 7, chapter 8, and
 
 NewGBAXL for looking through the whole game as well, fixing text alignments
 
-arhkma_muddykipz for looking through chapters 1-5, and fixing typos.
+Arhkma_Muddykipz for looking through chapters 1-5, and fixing typos.
 
-mashedmonk for looking through the whole game and fixing typos.
+Mashedmonk for looking through the whole game and fixing typos.
 
 Muttvil For looking through Disc 2 and giving it a more detailed translation.
 
 ## Art replacement by
 
-aldi_09 for re-creating the title card to be in English, along with the banners used in game/save.
+Aldi_09 for re-creating the title card to be in English, along with the banners used in game/save.
 
 NewGBAXL for making the rest of the graphic changes to the menus/sub menus
