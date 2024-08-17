@@ -1,6 +1,6 @@
 ## What is a `THP` file? `THP` file is a propriety video format made by Nintendo for the GameCube and reused again for the Wii. 
 
-The following tutorial was made by the user [mashedmonk](https://github.com/mashedmonk)
+The following tutorial was made by the user [mashedmonk](https://github.com/mashedmonk) and slightly edited by [radianthero](https://github.com/radianthero)
 
 # How to make thp
 
