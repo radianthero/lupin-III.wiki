@@ -1,6 +1,6 @@
 # These are all the amazing people that have worked on the project over the years.
 
-Original translation and programming were done by Peter Lemon.
+Original translation and programming were done by [Peter Lemon](https://github.com/PeterLemon/GC), which can be [found here](https://github.com/PeterLemon/GC/tree/master/Translate/Lupin%20The%20Third%20-%20Umi%20Ni%20Kieta%20Hihou)
 
 [Radianthero](https://github.com/radianthero) for working on the project years after it was last worked on.
 
