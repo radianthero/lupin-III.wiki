@@ -1,0 +1,1 @@
+When using Dolphin and its texture dumping, the video scenes come up in grayscale as a frame buffer, while the sprite scenes are in color. The game also runs at a lower resolution, ranging from 320x176 to 640x352 outside the title screen.
