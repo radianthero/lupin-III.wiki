@@ -2,9 +2,9 @@ NewGBAXL made a handy script that takes all the tpl and extracts them. Simply ru
 
     `import struct
 
-import struct
+    import struct
 
-def extract_tpls(input_file, output_folder):
+    def extract_tpls(input_file, output_folder):
     with open(input_file, 'rb') as file:
         file_content = file.read()
 
