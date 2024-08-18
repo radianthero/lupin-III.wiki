@@ -1,6 +1,6 @@
 NewGBAXL made a handy script that takes all the tpl and extracts them. Simply run this as a .bat, or in cmd. An example is shown at the bottom.
 
-    `import struct
+    import struct
 
     import struct
 
